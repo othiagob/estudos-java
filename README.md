@@ -1,34 +1,48 @@
-# Estudos de Java
+# ☕ Base de Conhecimento Java — do básico ao Spring
 
-Roadmap e registro de estudos de Java do básico ao avançado, focado no que o mercado pede para vagas júnior/back-end.
+Base de conhecimento pessoal de **Thiago Borghardt** para aprender Java de forma teórica **e** prática, do primeiro programa até estar confortável para estudar o framework **Spring** — sem pular etapas e sem depender de decorar tutoriais.
 
-## Objetivo
-Construir base sólida em Java moderno e evoluir até uma API completa com Spring Boot, banco de dados, testes e deploy — com um projeto de portfólio forte.
+A trilha de vídeos principal é a **Maratona Java, do DevDojo**, complementada pela documentação oficial do Java, livros de referência e exercícios próprios. O vídeo mostra o caminho; esta base é onde o conhecimento é consolidado, praticado e revisado.
 
-## Stack alvo
-- Java 21/25 (LTS)
-- Spring Boot e APIs REST
-- PostgreSQL e SQL
-- JPA/Hibernate
-- JUnit e Mockito
-- Git e GitHub
-- Docker
+## Como usar esta base
 
-## Como este repositório está organizado
-- `CHECKLIST.md` — checklist pelo mercado, em 10 blocos, para marcar progresso
-- `aula-01/` — primeira aula: primeiro programa Java (`OlaMundo.java`)
+1. Comece pelo [ROADMAP.md](ROADMAP.md) para ver a jornada inteira e onde você está.
+2. Leia a [METODOLOGIA.md](METODOLOGIA.md) uma vez: ela explica **como** estudar cada tópico para realmente reter.
+3. Estude **um tópico por vez**, na ordem. Cada tópico tem teoria, exemplos comentados, exercícios e critério de conclusão.
+4. Registre o avanço em [PROGRESSO.md](PROGRESSO.md), incluindo as revisões espaçadas.
+5. Só avance quando cumprir o critério de conclusão do tópico: **explicar com suas palavras + codar do zero + resolver os exercícios**.
 
-## Roadmap resumido
-1. Fundamentos de Java
-2. Orientação a objetos
-3. Java intermediário (Collections, Streams, exceções)
-4. Git, GitHub e Maven/Gradle
-5. SQL e banco de dados
-6. Spring Boot e APIs REST
-7. JPA/Hibernate
-8. Testes com JUnit/Mockito
-9. Segurança básica (Spring Security/JWT)
-10. Docker, deploy e diferenciais
+> Regra de ouro: assistir não é aprender. Um tópico só está concluído quando você consegue reconstruí-lo sem olhar.
 
-## Progresso
-Atualizado conforme avanço nos estudos. Critério para marcar um item: conseguir construir e explicar sozinho, sem copiar tutorial.
+## Estrutura
+
+```text
+estudos-java/
+├── README.md          # esta página
+├── ROADMAP.md         # a jornada completa, em fases, até o Spring
+├── METODOLOGIA.md     # como estudar: ciclo por tópico e revisões
+├── PROGRESSO.md       # onde você está, revisões e diário de erros
+├── FONTES.md          # fontes oficiais e referências usadas
+├── modelos/           # modelo padrão de cada novo tópico
+├── 00-comecando/      # Fase 0 — como o Java funciona e ambiente
+│   └── 01-como-o-java-funciona/
+├── CHECKLIST.md       # checklist de mercado (material anterior, mantido como referência)
+└── aula-01/           # primeiro material criado (será incorporado às fases)
+```
+
+As pastas das fases seguintes (`01-fundamentos/`, `02-orientacao-a-objetos/` etc.) serão criadas **conforme você avança**, um tópico por vez — nada de gerar a base inteira de uma vez e virar um depósito de arquivos nunca lidos.
+
+## Onde você está agora
+
+- **Fase atual:** 0 — Começando
+- **Tópico atual:** [01 — Como o Java funciona](00-comecando/01-como-o-java-funciona/README.md)
+- **Próximo tópico:** variáveis e tipos primitivos (criado após a conclusão deste)
+
+## Objetivo final
+
+Ao fim da jornada, você será capaz de:
+
+- Escrever, compilar, depurar e testar programas Java com autonomia;
+- Modelar sistemas com orientação a objetos e usar bem as APIs da linguagem (coleções, streams, datas, arquivos, concorrência);
+- Entender o que acontece "por baixo do capô" (JVM, memória, threads);
+- Entrar no **Spring Boot** entendendo o que o framework faz por você — e não apenas copiando anotações.
